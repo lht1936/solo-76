@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01DD8658D823DAD9E014A9CB /* StatusBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1339B02561AE142AEE66E262 /* StatusBarView.swift */; };
+		1A33F89AE2004840EE2B009C /* VolumesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CA9CBF891610F962BA9BED /* VolumesView.swift */; };
+		2D27C282571690715C39D434 /* NetworksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD10C5056B5BD0EC1D4C0E0 /* NetworksView.swift */; };
+		37D2868C42A8419F5E7AD411 /* ContainerDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7C3785CB3FF3AFAF48FF4E /* ContainerDetailView.swift */; };
+		3F50CB224200FAE5AC4BCE51 /* ContainersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF7394C5C44C4E68F0D59D78 /* ContainersView.swift */; };
+		40293C8B3D0613E627655A8F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D66AEE244F86A0EC73A251D9 /* ContentView.swift */; };
+		432BEC54CD47CA2AAA5E33A1 /* NetworkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44182AFE985525DB4D3B73CF /* NetworkModels.swift */; };
+		7054194AEDEA2C6E1E69EF13 /* DockerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F335B06A7A1FACF96B64F7D0 /* DockerClient.swift */; };
+		7262A51682CBB39A2979F25F /* ImagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5AEEB609B423E87CB0341D2 /* ImagesView.swift */; };
+		843AEED3E086F82545DE4791 /* DockerKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8319E289EFC400974B3D5AAA /* DockerKitApp.swift */; };
+		8BF8070BF5DB15D5C06C852F /* VolumeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3034288028602298AD9361BE /* VolumeModels.swift */; };
+		ADD082ED53CC2FD962754838 /* ImageModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA7A266559A11BE65422ED0 /* ImageModels.swift */; };
+		C7DAA86968976E7C094B107A /* ContainerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B569AF22198311977E20E1 /* ContainerModels.swift */; };
+		D26531909AD8CF202CA2B98C /* LogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D591BB34AFA7BAB04632B2 /* LogsView.swift */; };
+		D2E1C4FAC30160456F63D89D /* DockerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273CA17BFAB8C0C1B88BA294 /* DockerViewModel.swift */; };
+		E2218035DAFA3BA4217E57D4 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3989C7EEBBB0072612F83F8 /* SidebarView.swift */; };
+		E27AB3F772AB3EDA7F37086E /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDFE28B7FCED2E8DA0D05493 /* StatsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1339B02561AE142AEE66E262 /* StatusBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarView.swift; sourceTree = "<group>"; };
+		19CA9CBF891610F962BA9BED /* VolumesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumesView.swift; sourceTree = "<group>"; };
+		273CA17BFAB8C0C1B88BA294 /* DockerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerViewModel.swift; sourceTree = "<group>"; };
+		3034288028602298AD9361BE /* VolumeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeModels.swift; sourceTree = "<group>"; };
+		3A7C3785CB3FF3AFAF48FF4E /* ContainerDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContainerDetailView.swift; sourceTree = "<group>"; };
+		3FA7A266559A11BE65422ED0 /* ImageModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageModels.swift; sourceTree = "<group>"; };
+		44182AFE985525DB4D3B73CF /* NetworkModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkModels.swift; sourceTree = "<group>"; };
+		5317A228C54F5FD1FE5794E5 /* DockerKit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DockerKit.entitlements; sourceTree = "<group>"; };
+		73700E393ED26BE57793E1E5 /* DockerKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DockerKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8319E289EFC400974B3D5AAA /* DockerKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerKitApp.swift; sourceTree = "<group>"; };
+		A7D591BB34AFA7BAB04632B2 /* LogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogsView.swift; sourceTree = "<group>"; };
+		AFD10C5056B5BD0EC1D4C0E0 /* NetworksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworksView.swift; sourceTree = "<group>"; };
+		BDFE28B7FCED2E8DA0D05493 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		C3989C7EEBBB0072612F83F8 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		C5AEEB609B423E87CB0341D2 /* ImagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagesView.swift; sourceTree = "<group>"; };
+		D66AEE244F86A0EC73A251D9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D8B569AF22198311977E20E1 /* ContainerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContainerModels.swift; sourceTree = "<group>"; };
+		DF7394C5C44C4E68F0D59D78 /* ContainersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContainersView.swift; sourceTree = "<group>"; };
+		F335B06A7A1FACF96B64F7D0 /* DockerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerClient.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1DB95C989F2187A828DAF146 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				73700E393ED26BE57793E1E5 /* DockerKit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A00685414180C9A6AC2B355 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F335B06A7A1FACF96B64F7D0 /* DockerClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7477830D78AF3AF3BC75D239 = {
+			isa = PBXGroup;
+			children = (
+				A67FA57004762979FE9638E5 /* DockerKit */,
+				1DB95C989F2187A828DAF146 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A67FA57004762979FE9638E5 /* DockerKit */ = {
+			isa = PBXGroup;
+			children = (
+				D66AEE244F86A0EC73A251D9 /* ContentView.swift */,
+				5317A228C54F5FD1FE5794E5 /* DockerKit.entitlements */,
+				8319E289EFC400974B3D5AAA /* DockerKitApp.swift */,
+				DED0E7795B9EC5513BD470C9 /* Models */,
+				5A00685414180C9A6AC2B355 /* Services */,
+				D354371A06DE73C0D1F17237 /* ViewModels */,
+				C5742F3B78343027452A4EE7 /* Views */,
+			);
+			path = DockerKit;
+			sourceTree = "<group>";
+		};
+		C5742F3B78343027452A4EE7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A7C3785CB3FF3AFAF48FF4E /* ContainerDetailView.swift */,
+				DF7394C5C44C4E68F0D59D78 /* ContainersView.swift */,
+				C5AEEB609B423E87CB0341D2 /* ImagesView.swift */,
+				A7D591BB34AFA7BAB04632B2 /* LogsView.swift */,
+				AFD10C5056B5BD0EC1D4C0E0 /* NetworksView.swift */,
+				C3989C7EEBBB0072612F83F8 /* SidebarView.swift */,
+				BDFE28B7FCED2E8DA0D05493 /* StatsView.swift */,
+				1339B02561AE142AEE66E262 /* StatusBarView.swift */,
+				19CA9CBF891610F962BA9BED /* VolumesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D354371A06DE73C0D1F17237 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				273CA17BFAB8C0C1B88BA294 /* DockerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DED0E7795B9EC5513BD470C9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D8B569AF22198311977E20E1 /* ContainerModels.swift */,
+				3FA7A266559A11BE65422ED0 /* ImageModels.swift */,
+				44182AFE985525DB4D3B73CF /* NetworkModels.swift */,
+				3034288028602298AD9361BE /* VolumeModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		77C682B542EAE7C4D872440A /* DockerKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B3C80D241BBD43477C8F519 /* Build configuration list for PBXNativeTarget "DockerKit" */;
+			buildPhases = (
+				E43B779EF550D6F71D116234 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DockerKit;
+			packageProductDependencies = (
+			);
+			productName = DockerKit;
+			productReference = 73700E393ED26BE57793E1E5 /* DockerKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BD9A4CB5CB8D26BFF276C624 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					77C682B542EAE7C4D872440A = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5461A164DBB5A76E05D494C8 /* Build configuration list for PBXProject "DockerKit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7477830D78AF3AF3BC75D239;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1DB95C989F2187A828DAF146 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				77C682B542EAE7C4D872440A /* DockerKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E43B779EF550D6F71D116234 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37D2868C42A8419F5E7AD411 /* ContainerDetailView.swift in Sources */,
+				C7DAA86968976E7C094B107A /* ContainerModels.swift in Sources */,
+				3F50CB224200FAE5AC4BCE51 /* ContainersView.swift in Sources */,
+				40293C8B3D0613E627655A8F /* ContentView.swift in Sources */,
+				7054194AEDEA2C6E1E69EF13 /* DockerClient.swift in Sources */,
+				843AEED3E086F82545DE4791 /* DockerKitApp.swift in Sources */,
+				D2E1C4FAC30160456F63D89D /* DockerViewModel.swift in Sources */,
+				ADD082ED53CC2FD962754838 /* ImageModels.swift in Sources */,
+				7262A51682CBB39A2979F25F /* ImagesView.swift in Sources */,
+				D26531909AD8CF202CA2B98C /* LogsView.swift in Sources */,
+				432BEC54CD47CA2AAA5E33A1 /* NetworkModels.swift in Sources */,
+				2D27C282571690715C39D434 /* NetworksView.swift in Sources */,
+				E2218035DAFA3BA4217E57D4 /* SidebarView.swift in Sources */,
+				E27AB3F772AB3EDA7F37086E /* StatsView.swift in Sources */,
+				01DD8658D823DAD9E014A9CB /* StatusBarView.swift in Sources */,
+				8BF8070BF5DB15D5C06C852F /* VolumeModels.swift in Sources */,
+				1A33F89AE2004840EE2B009C /* VolumesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		841CA5DBBF0778B9103EBA27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DockerKit/DockerKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DockerKit;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dockerkit.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		D5D018304DD20DAE0607A49F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DC5FD1D2DF2958DCB7D8FD1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F102C04CC6D7841E9DAEDE7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DockerKit/DockerKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DockerKit;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dockerkit.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B3C80D241BBD43477C8F519 /* Build configuration list for PBXNativeTarget "DockerKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F102C04CC6D7841E9DAEDE7F /* Debug */,
+				841CA5DBBF0778B9103EBA27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5461A164DBB5A76E05D494C8 /* Build configuration list for PBXProject "DockerKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC5FD1D2DF2958DCB7D8FD1C /* Debug */,
+				D5D018304DD20DAE0607A49F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BD9A4CB5CB8D26BFF276C624 /* Project object */;
+}
