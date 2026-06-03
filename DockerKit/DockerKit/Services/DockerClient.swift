@@ -109,14 +109,14 @@ actor DockerClient {
 
     private func decodeChunked(_ data: Data) throws -> Data {
         var result = Data()
-        var offset = 0
+        var offset = data.startIndex
 
-        while offset < data.count {
-            guard let sizeEnd = data[offset...].firstIndex(of: UInt8(ascii: "\n")) else {
+        while offset < data.endIndex {
+            guard let newlineIndex = data[offset...].firstIndex(of: UInt8(ascii: "\n")) else {
                 break
             }
 
-            let sizeData = data[offset..<sizeEnd]
+            let sizeData = data[offset..<newlineIndex]
             guard let sizeStr = String(data: sizeData, encoding: .utf8)?.trimmingCharacters(in: .whitespacesAndNewlines),
                   let size = Int(sizeStr, radix: 16) else {
                 break
@@ -124,12 +124,14 @@ actor DockerClient {
 
             if size == 0 { break }
 
-            let chunkStart = sizeEnd + 1
-            let chunkEnd = chunkStart + size
-            if chunkEnd <= data.count {
-                result.append(data[chunkStart..<chunkEnd])
-            }
-            offset = chunkEnd + 2
+            let chunkStart = data.index(after: newlineIndex)
+            let chunkEnd = data.index(chunkStart, offsetBy: size)
+            guard chunkEnd <= data.endIndex else { break }
+
+            result.append(data[chunkStart..<chunkEnd])
+            offset = data.index(chunkEnd, offsetBy: 2)
+
+            guard offset <= data.endIndex else { break }
         }
 
         return result
@@ -236,24 +238,25 @@ actor DockerClient {
 
     static func parseDockerLogStream(_ data: Data) -> String {
         var result = [String]()
-        var offset = 0
+        var offset = data.startIndex
 
-        while offset + 8 <= data.count {
-            _ = data[offset]
-            offset += 4
+        while data.distance(from: offset, to: data.endIndex) >= 8 {
+            offset = data.index(offset, offsetBy: 4)
 
-            let length = Int(data[offset]) << 24 |
-                         Int(data[offset + 1]) << 16 |
-                         Int(data[offset + 2]) << 8 |
-                         Int(data[offset + 3])
-            offset += 4
+            let lengthData = data[offset..<data.index(offset, offsetBy: 4)]
+            let length = Int(lengthData[0]) << 24 |
+                         Int(lengthData[1]) << 16 |
+                         Int(lengthData[2]) << 8 |
+                         Int(lengthData[3])
+            offset = data.index(offset, offsetBy: 4)
 
-            guard offset + length <= data.count else { break }
+            guard data.distance(from: offset, to: data.endIndex) >= length else { break }
 
-            if let line = String(data: data[offset..<(offset + length)], encoding: .utf8) {
+            let lineEnd = data.index(offset, offsetBy: length)
+            if let line = String(data: data[offset..<lineEnd], encoding: .utf8) {
                 result.append(line)
             }
-            offset += length
+            offset = lineEnd
         }
 
         if result.isEmpty, let fallback = String(data: data, encoding: .utf8) {
